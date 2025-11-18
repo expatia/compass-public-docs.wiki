@@ -1,3 +1,3 @@
-Welcome to the compass-public-docs wiki!
+Welcome our product wiki!
 
 This is the home page
