@@ -1,0 +1,1 @@
+The custom footer for Compass
