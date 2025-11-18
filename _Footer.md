@@ -1,1 +1,1 @@
-The custom footer for Compass
+The custom footer for company
