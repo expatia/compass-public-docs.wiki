@@ -1,1 +1,1 @@
-The custom sidebar for Compass
+The custom sidebar for company.
